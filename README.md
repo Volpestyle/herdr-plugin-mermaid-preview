@@ -28,7 +28,7 @@ viewport. Use `n`/`p` or `]`/`[` to browse, `r` to rerender, and `q` to close.
 
 ## Requirements
 
-- Node.js 22.12 or newer
+- Node.js 22.13 or newer
 - One of:
   - **Herdr TUI** 0.7.1 or newer with `[experimental] kitty_graphics = true` in
     a Kitty-graphics-compatible outer terminal (such as Ghostty)
